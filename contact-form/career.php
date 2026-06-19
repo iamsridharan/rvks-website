@@ -5,7 +5,7 @@
 <!-- =================== /META BOC ==================== -->
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="description" content="RVKS and Associates, Chartered Accountants, is a India-based firm of dedicated professionals who provide a complete range of corporate solutions in the areas of audit, taxation and accounting services to individuals and corporates.  ">
+<meta name="description" content="RVKS and Associates, Chartered Accountants, is an India-based firm of dedicated professionals who provide a complete range of corporate solutions in the areas of audit, taxation and accounting services to individuals and corporates.  ">
 <meta name="author" content="R V K S and Associates">
 <meta name="keywords" content="RVKS, Chartered Accountants, CA Firm in Chennai, Best CA Firm in Chennai, Insolvency, Audit and Assurance Services, Comprehensive BFSI Services, Direct Taxes, Company law Matters, Indirect Taxation, Due Diligence, Corporate Systems, Insolvency and Bankruptcy Code 2016,Business management Consulting, Virtual CFO Services, Digital Services,">
 <meta name="contact" content="info@rvks.in">

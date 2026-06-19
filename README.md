@@ -86,7 +86,7 @@ The repository includes:
 | Layer | Technology |
 |---|---|
 | Markup | HTML5 |
-| Base theme | YIT responsive HTML5 template |
+| Base theme | RVKS responsive HTML5 |
 | CSS framework | Bootstrap 4 (`css/bootstrap.css`) |
 | Theme CSS | `yit-style.css`, `yit-theme.css`, `yit-elements.css`, `yit-shortcodes.css`, `yit-responsive.css`, etc. |
 | Custom premium CSS | `css/rvk-premium-chrome.css` + page-specific `rvk-*-premium.css` files |

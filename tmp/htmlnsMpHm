@@ -1,0 +1,13 @@
+<?php
+$db = &JFactory::getDBO();
+$query = "select company_profile from #__companyprofile";
+$db->setQuery($query);
+$company = $db->loadObject();
+?>
+<div class="col-sm-12 download"><a href="components/com_members/attachments/<?php echo $company->company_profile; ?>" target="_blank"><img src="images/download_icon.png" alt="" />Download Profile</a>
+</div>
+<div class="modcontent_txt">
+	<p>RVKS and Associates, Chartered Accountants, is a India-based firm of dedicated professionals who provide a complete range of corporate solutions in the areas of audit, taxation and accounting services to individuals and corporates. &nbsp;</p>
+</div>
+<div class="modcontent_more"><a href="index.php?option=com_content&amp;view=article&amp;id=1&amp;Itemid=135">For more...</a>
+</div>

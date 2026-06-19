@@ -1,0 +1,144 @@
+RVKS WEBSITE — CHANGES LOG
+Date: Wednesday, 27 May 2026
+Written in simple language for easy reading.
+
+
+================================================================================
+CHANGES THAT APPLY TO THE WHOLE WEBSITE
+================================================================================
+
+1. Menu updated
+   - The word "CONNECT" was removed from the top menu on all pages.
+
+2. Partner count corrected
+   - Some pages said 16 or 17 partners. All main pages now correctly say 14 partners.
+
+3. New logo in the header
+   - The logo shown at the top of every page was updated to the new RVKS header logo.
+
+
+================================================================================
+CONTACT US PAGE
+================================================================================
+
+4. Office addresses updated
+   - All 10 office locations were updated with the correct addresses, phone numbers,
+     and email IDs as provided.
+
+   The 10 offices are:
+   - Chennai (Registered Office)
+   - Bengaluru — FF-A, Shiva Enclave (Second Office)
+   - Hyderabad
+   - Bengaluru — FF-B and SF-B, Shiva Enclave (Sanjay Nagar)
+   - Devanahalli
+   - Mumbai (Sion East)
+   - Bengaluru — Basavanagudi
+   - Bengaluru — K Narayanpura
+   - Vijayawada (Gollapudi)
+   - Nashik
+
+5. Map links updated
+   - Each office now has the correct "Open in maps" link.
+   - Special links were set for:
+     • Nashik
+     • Bengaluru (Second Office and Sanjay Nagar office)
+     • Chennai
+
+6. Interactive office map added
+   - A map was added showing all 10 offices across India.
+   - You can click each location on the map to see details and get directions.
+   - OpenStreetMap is used for the map (Google Maps was tried first, but it showed
+     a "For development purposes only" message on the website, so OpenStreetMap
+     was used instead to avoid that).
+
+7. Contact page design improved
+   - The page was cleaned up to look more professional and easier to read.
+
+
+================================================================================
+PROFILE PAGE (ABOUT US)
+================================================================================
+
+8. Mission statement wording fixed
+   - One line in the mission statement used the word "enjoyment," which did not
+     fit a professional firm website.
+   - It was changed to "operational ease" so the sentence reads more appropriately.
+
+
+================================================================================
+COMPLIANCE PAGE
+================================================================================
+
+9. Full page redesign
+   - The Compliance page was redesigned to look more professional and modern.
+   - Added richer backgrounds, subtle 3D-style effects, and a cleaner layout.
+   - The page is now easier to read and better organised.
+
+10. Top banner and breadcrumb area fixed
+    - The old breadcrumb background image did not match the new design and looked
+      out of place. It was replaced with a cleaner, design-friendly look.
+
+11. "Service offerings / What we handle" section fixed
+    - The background in this section did not flow smoothly and looked broken.
+    - Empty coloured strips on the left and right sides of the section were removed
+      so the background looks even and continuous.
+
+12. Compliance team photo replaced
+    - The old stock image (compliance.jpg) was removed.
+    - It was replaced with the new RVKS Compliance Team photo that was provided.
+
+
+================================================================================
+BUSINESS FACILITATION SERVICES PAGE
+================================================================================
+
+13. Full page redesign
+    - The Business Facilitation page was redesigned in the same premium style as
+      the Compliance page — with modern backgrounds, 3D-style cards, and a
+      clearer structure.
+
+14. Duplicate content removed
+    - Some service descriptions were repeating the same information (especially
+      around Corporate Advisory and Funding).
+    - Content was reorganised into 6 clear service areas:
+      • Entity setup
+      • Governance documentation
+      • Virtual CFO
+      • Funding advisory
+      • Strategy and restructuring
+      • Transactions and insolvency
+
+15. Business advisory photo replaced
+    - The old image (business1.jpg) in the "Why RVKS" section was replaced with
+      the new advisory photo that was provided (showing the RVKS team with the
+      "Practical support for growing businesses" message).
+
+
+================================================================================
+SERVICES PAGE AND HOME PAGE
+================================================================================
+
+16. Service descriptions updated
+    - Short descriptions for Compliance and Business Facilitation on the Services
+      page and Home page were updated to match the new page content.
+
+
+================================================================================
+NOT YET UPDATED (FOR REFERENCE)
+================================================================================
+
+These items were not changed today but may need attention later:
+
+- bsc.html — This is an older copy of the business page. It still uses the old
+  business1.jpg image and does not have the new redesign.
+
+- cc.html — This is an older copy of the compliance page. It may still use the
+  old compliance.jpg image.
+
+- Header logo — If the logo still shows a dark box behind it, a transparent
+  background version of the logo file may be needed.
+
+
+================================================================================
+END OF LOG
+================================================================================

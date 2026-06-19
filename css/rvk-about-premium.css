@@ -1,0 +1,241 @@
+/*
+ * RVKS About page premium redesign
+ * Scope: about-us.html only via body.rvk-about-premium
+ */
+
+body.rvk-about-premium {
+  --rvk-ink: #101827;
+  --rvk-ink-soft: #55627b;
+  --rvk-surface: #f6f8fc;
+  --rvk-surface-2: #edf2f9;
+  --rvk-card: #ffffff;
+  --rvk-gold: #c4a035;
+  --rvk-gold-soft: rgba(196, 160, 53, 0.22);
+  --rvk-shadow-sm: 0 10px 24px rgba(16, 24, 39, 0.08);
+  --rvk-shadow-md: 0 18px 46px rgba(16, 24, 39, 0.12);
+  background: linear-gradient(180deg, #f7f9fd 0%, #ffffff 420px);
+  color: var(--rvk-ink);
+}
+
+body.rvk-about-premium .page-wrapper {
+  overflow: clip;
+}
+
+body.rvk-about-premium h5,
+body.rvk-about-premium h6 {
+  color: var(--rvk-ink);
+}
+
+body.rvk-about-premium p,
+body.rvk-about-premium li {
+  color: var(--rvk-ink-soft);
+  line-height: 1.8;
+}
+
+body.rvk-about-premium .about-company {
+  padding-top: 52px;
+  padding-bottom: 54px;
+}
+
+body.rvk-about-premium .about-company.light-grey-color-bg {
+  background: linear-gradient(180deg, #f5f8fd 0%, #f0f4fb 100%) !important;
+}
+
+body.rvk-about-premium .about-company.white-color-bg {
+  background: #ffffff !important;
+}
+
+/* Feature media */
+body.rvk-about-premium .about-history {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(16, 24, 39, 0.08);
+  box-shadow: var(--rvk-shadow-md);
+  background: #fff;
+}
+
+body.rvk-about-premium .about-history figure {
+  margin: 0;
+}
+
+body.rvk-about-premium .about-history img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+body.rvk-about-premium .about-history h6 {
+  position: absolute !important;
+  top: 16px;
+  left: 16px;
+  margin: 0 !important;
+  z-index: 2;
+  background: rgba(16, 24, 39, 0.86) !important;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px !important;
+  padding: 0.4rem 0.85rem !important;
+  font-size: 0.68rem !important;
+  letter-spacing: 0.08em;
+}
+
+/* Content cards */
+body.rvk-about-premium .about-content {
+  width: 100%;
+  background: var(--rvk-card);
+  border: 1px solid rgba(16, 24, 39, 0.08);
+  border-radius: 16px;
+  box-shadow: var(--rvk-shadow-sm);
+  padding: clamp(1.2rem, 2.4vw, 2rem) !important;
+}
+
+body.rvk-about-premium .about-content h5 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+  letter-spacing: 0.01em;
+}
+
+body.rvk-about-premium .about-content.text-right {
+  text-align: left !important;
+}
+
+body.rvk-about-premium .about-content .style-three {
+  margin: 0.65rem 0 1.15rem !important;
+  border-top: none !important;
+  height: 2px;
+  width: 72px;
+  background: linear-gradient(90deg, var(--rvk-gold), rgba(196, 160, 53, 0.2));
+  opacity: 1;
+}
+
+body.rvk-about-premium .about-content .yit-common-listing {
+  margin-top: 0.6rem;
+}
+
+body.rvk-about-premium .about-content .yit-common-listing li {
+  position: relative;
+  padding-left: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+body.rvk-about-premium .about-content .yit-common-listing li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--rvk-gold);
+}
+
+/* Approach + resources cards */
+body.rvk-about-premium .yit-feature.style-12 {
+  margin-top: 26px;
+}
+
+body.rvk-about-premium .yit-feature.style-12 .yit-feature-item {
+  height: 100%;
+  border: 1px solid rgba(16, 24, 39, 0.08) !important;
+  border-radius: 14px;
+  background: #fff !important;
+  box-shadow: var(--rvk-shadow-sm);
+  padding: 1.45rem 1.2rem !important;
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+body.rvk-about-premium .yit-feature.style-12 .yit-feature-item:hover {
+  transform: translateY(-4px);
+  border-color: var(--rvk-gold-soft) !important;
+  box-shadow: var(--rvk-shadow-md);
+}
+
+body.rvk-about-premium .yit-feature.style-12 .yit-feature-item h6 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.3rem !important;
+  font-weight: 700;
+  margin-bottom: 0.35rem !important;
+}
+
+body.rvk-about-premium .yit-feature.style-12 .yit-feature-item h6 a {
+  color: var(--rvk-ink) !important;
+  text-decoration: none;
+}
+
+/* CTA strip */
+body.rvk-about-premium section.space-grey-color-bg {
+  background: linear-gradient(120deg, #162238 0%, #0f1828 100%) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+body.rvk-about-premium .yit-cta h6 {
+  color: #f1f6ff !important;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  font-weight: 600;
+  margin: 0;
+}
+
+body.rvk-about-premium section.space-grey-color-bg .btn.btn-radius {
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 10px;
+  padding: 0.88rem 1rem;
+}
+
+body.rvk-about-premium section.space-grey-color-bg .btn.btn-radius:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+/* Contact strip */
+body.rvk-about-premium .finance-contact {
+  background: linear-gradient(180deg, #f3f6fc 0%, #eef3fb 100%);
+  padding-top: 20px !important;
+  padding-bottom: 36px !important;
+}
+
+body.rvk-about-premium .finance-contact .yit-contact-item {
+  border: 1px solid rgba(16, 24, 39, 0.08);
+  border-radius: 14px;
+  background: #fff !important;
+  box-shadow: var(--rvk-shadow-sm);
+}
+
+body.rvk-about-premium .finance-contact .yit-contact-item i {
+  color: #1b2842 !important;
+}
+
+body.rvk-about-premium .finance-contact .btn.btn-block {
+  border: 1px solid rgba(16, 24, 39, 0.22);
+  background: #fff;
+  color: #111b2d;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}
+
+/* Back-to-top polish */
+body.rvk-about-premium .back-top a {
+  background: #132038 !important;
+  box-shadow: 0 8px 24px rgba(16, 24, 39, 0.25);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  body.rvk-about-premium .about-company {
+    padding-top: 34px;
+    padding-bottom: 36px;
+  }
+
+  body.rvk-about-premium .about-content {
+    margin-top: 16px;
+  }
+}
+

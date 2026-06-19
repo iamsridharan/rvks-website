@@ -1,0 +1,326 @@
+/*
+ * RVKS standalone Contact page
+ * Scope: contact-us.html via body.rvk-contact-premium
+ */
+
+body.rvk-contact-premium {
+  --rvk-ink: #101827;
+  --rvk-ink-soft: #5a6882;
+  --rvk-surface: #f5f8fd;
+  --rvk-card: #ffffff;
+  --rvk-gold: #c4a035;
+  --rvk-gold-soft: rgba(196, 160, 53, 0.22);
+  --rvk-shadow-sm: 0 10px 24px rgba(16, 24, 39, 0.08);
+  --rvk-shadow-md: 0 18px 46px rgba(16, 24, 39, 0.12);
+  background: linear-gradient(180deg, #f7f9fd 0%, #ffffff 420px);
+  color: var(--rvk-ink);
+}
+
+body.rvk-contact-premium .page-wrapper {
+  overflow: visible;
+}
+
+body.rvk-contact-premium h2,
+body.rvk-contact-premium h5,
+body.rvk-contact-premium h6 {
+  color: var(--rvk-ink);
+}
+
+body.rvk-contact-premium p {
+  color: var(--rvk-ink-soft);
+  line-height: 1.8;
+}
+
+body.rvk-contact-premium .rvk-contact-hero {
+  padding: 54px 0 28px;
+}
+
+body.rvk-contact-premium .rvk-contact-hero-panel {
+  border: 1px solid rgba(16, 24, 39, 0.08);
+  border-radius: 18px;
+  box-shadow: var(--rvk-shadow-sm);
+  background: var(--rvk-card);
+  text-align: center;
+  padding: 1.75rem 1.1rem 1.5rem;
+}
+
+body.rvk-contact-premium .rvk-contact-hero h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.9rem, 3vw, 2.7rem);
+  margin-bottom: 0.45rem;
+}
+
+body.rvk-contact-premium .rvk-contact-kicker {
+  display: inline-block;
+  border-radius: 999px;
+  border: 1px solid rgba(16, 24, 39, 0.12);
+  background: #fff;
+  padding: 0.32rem 0.75rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1a263d;
+  margin-bottom: 0.75rem;
+}
+
+body.rvk-contact-premium .rvk-branch-section {
+  padding: 10px 0 36px;
+}
+
+body.rvk-contact-premium .rvk-branch-grid {
+  row-gap: 16px;
+}
+
+body.rvk-contact-premium .rvk-branch-card {
+  height: 100%;
+  border: 1px solid rgba(16, 24, 39, 0.08);
+  border-radius: 16px;
+  box-shadow: var(--rvk-shadow-sm);
+  background: #fff;
+  padding: 1.2rem 1.1rem 1rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+body.rvk-contact-premium .rvk-branch-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--rvk-gold-soft);
+  box-shadow: var(--rvk-shadow-md);
+}
+
+body.rvk-contact-premium .rvk-branch-city {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1e2e48;
+  border: 1px solid rgba(16, 24, 39, 0.12);
+  border-radius: 999px;
+  padding: 0.25rem 0.62rem;
+  margin-bottom: 0.68rem;
+}
+
+body.rvk-contact-premium .rvk-branch-card h6 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.3rem;
+  margin-bottom: 0.52rem;
+}
+
+body.rvk-contact-premium .rvk-branch-card address {
+  margin-bottom: 0.78rem;
+  color: var(--rvk-ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  font-style: normal;
+}
+
+body.rvk-contact-premium .rvk-branch-meta {
+  border-top: 1px dashed rgba(16, 24, 39, 0.12);
+  margin-top: 0.72rem;
+  padding-top: 0.62rem;
+  margin-bottom: 0.7rem;
+}
+
+body.rvk-contact-premium .rvk-branch-meta p {
+  margin-bottom: 0.24rem;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+body.rvk-contact-premium .rvk-branch-meta p strong {
+  color: #1a263d;
+  font-weight: 700;
+}
+
+body.rvk-contact-premium .rvk-branch-meta a {
+  color: #12325b;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(18, 50, 91, 0.25);
+}
+
+body.rvk-contact-premium .rvk-branch-meta a:hover {
+  color: #0b203f;
+  border-bottom-color: var(--rvk-gold);
+}
+
+body.rvk-contact-premium .rvk-branch-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-weight: 700;
+  font-size: 0.72rem;
+  color: #132038;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(16, 24, 39, 0.2);
+  padding-bottom: 2px;
+}
+
+body.rvk-contact-premium .rvk-branch-link:hover {
+  color: #000;
+  border-bottom-color: var(--rvk-gold);
+}
+
+body.rvk-contact-premium .rvk-map-wrap {
+  padding: 8px 0 40px;
+}
+
+body.rvk-contact-premium .rvk-map-intro {
+  max-width: 640px;
+  margin: 0 auto 1.35rem;
+}
+
+body.rvk-contact-premium .rvk-map-title {
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.55rem, 2.4vw, 2rem);
+  margin-bottom: 0.55rem;
+}
+
+body.rvk-contact-premium .rvk-map-lead {
+  font-size: 0.95rem;
+  color: var(--rvk-ink-soft);
+}
+
+body.rvk-contact-premium .rvk-map-frame {
+  border: 1px solid rgba(16, 24, 39, 0.08);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--rvk-shadow-md);
+  background: #eef2f8;
+}
+
+body.rvk-contact-premium #rvk-office-map {
+  width: 100%;
+  height: 480px;
+  z-index: 1;
+}
+
+body.rvk-contact-premium .rvk-map-marker-wrap {
+  background: transparent;
+  border: none;
+}
+
+body.rvk-contact-premium .rvk-map-marker {
+  width: 26px;
+  height: 26px;
+  margin-left: -13px;
+  margin-top: -26px;
+  background: #132038;
+  border: 3px solid var(--rvk-gold);
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  box-shadow: 0 6px 16px rgba(16, 24, 39, 0.28);
+}
+
+body.rvk-contact-premium .leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  border: 1px solid rgba(16, 24, 39, 0.1);
+  box-shadow: var(--rvk-shadow-md);
+  padding: 0;
+}
+
+body.rvk-contact-premium .leaflet-popup-content {
+  margin: 0;
+  min-width: 200px;
+}
+
+body.rvk-contact-premium .rvk-map-popup {
+  padding: 0.85rem 0.95rem 0.75rem;
+}
+
+body.rvk-contact-premium .rvk-map-popup h6 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.12rem;
+  margin: 0 0 0.45rem;
+  color: var(--rvk-ink);
+  line-height: 1.35;
+}
+
+body.rvk-contact-premium .rvk-map-popup a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  font-size: 0.68rem;
+  color: #132038;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(16, 24, 39, 0.2);
+  padding-bottom: 2px;
+}
+
+body.rvk-contact-premium .rvk-map-popup a:hover {
+  border-bottom-color: var(--rvk-gold);
+  color: #000;
+}
+
+body.rvk-contact-premium .leaflet-popup-tip {
+  box-shadow: none;
+}
+
+body.rvk-contact-premium .leaflet-container a.leaflet-popup-close-button {
+  color: #132038;
+  font-size: 1.1rem;
+  padding: 6px 8px 0 0;
+}
+
+body.rvk-contact-premium .leaflet-container a.leaflet-popup-close-button:hover {
+  color: var(--rvk-gold);
+}
+
+body.rvk-contact-premium .leaflet-control-zoom a {
+  color: #132038;
+  border-color: rgba(16, 24, 39, 0.12);
+}
+
+body.rvk-contact-premium .leaflet-control-attribution {
+  font-size: 0.65rem;
+  background: rgba(255, 255, 255, 0.88);
+}
+
+body.rvk-contact-premium .leaflet-control-attribution a {
+  color: #12325b;
+}
+
+body.rvk-contact-premium .rvk-quick-contact {
+  background: linear-gradient(130deg, #162238 0%, #0f1828 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+body.rvk-contact-premium .rvk-quick-contact h6,
+body.rvk-contact-premium .rvk-quick-contact p,
+body.rvk-contact-premium .rvk-quick-contact a {
+  color: #eef3ff !important;
+}
+
+body.rvk-contact-premium .rvk-quick-contact .btn.btn-radius {
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 10px;
+  padding: 0.88rem 1rem;
+}
+
+body.rvk-contact-premium .rvk-quick-contact .btn.btn-radius:hover {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+body.rvk-contact-premium .back-top a {
+  background: #132038 !important;
+  box-shadow: 0 8px 24px rgba(16, 24, 39, 0.25);
+}
+
+@media (max-width: 767px) {
+  body.rvk-contact-premium #rvk-office-map {
+    height: 360px;
+  }
+}
